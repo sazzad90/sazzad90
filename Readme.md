@@ -84,30 +84,6 @@
 
 ---
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=sazzad90&show_icons=true&theme=transparent&hide_border=true&count_private=true"
-    alt="Sazzad's GitHub Stats"
-    height="180"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sazzad90&layout=compact&theme=transparent&hide_border=true"
-    alt="Most Used Languages"
-    height="180"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=sazzad90&theme=transparent&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
-</p>
-
----
-
 <p align="center">
   <i>Building products, solving problems, and learning every day.</i>
 </p>
